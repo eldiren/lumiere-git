@@ -256,7 +256,7 @@
     </div>
 
     <!-- Each section scrolls on its own; while both are open neither takes more than half the space. -->
-    <div class="flex min-h-0 flex-1 flex-col">
+    <div class="flex min-h-0 flex-1 flex-col overflow-y-auto">
       {#if st.conflicted.length}
         <section class="flex max-h-[30%] min-h-8 flex-col overflow-hidden">
           <div
@@ -503,7 +503,7 @@
           </span>
         </div>
         <Textarea
-          class="min-h-20 resize-none rounded-none border-0 border-t bg-transparent! text-sm shadow-none focus-visible:ring-0"
+          class="max-h-[min(10rem,20vh)] min-h-20 resize-none overflow-y-auto rounded-none border-0 border-t bg-transparent! text-sm shadow-none focus-visible:ring-0"
           placeholder="Description"
           bind:value={repo.draftBody}
           onkeydown={(e) => {

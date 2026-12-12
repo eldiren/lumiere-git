@@ -73,7 +73,7 @@
         <div class="text-base leading-snug font-medium">{c.subject}</div>
         {#if c.body}
           <div
-            class="text-muted-foreground mt-2 text-[13px] whitespace-pre-wrap"
+            class="text-muted-foreground mt-2 max-h-48 overflow-y-auto text-[13px] break-words whitespace-pre-wrap"
           >
             {c.body}
           </div>

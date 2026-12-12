@@ -19,7 +19,7 @@ installs the runtime it needs (`org.freedesktop.Sdk//25.08` and
 `org.electronjs.Electron2.BaseApp//25.08`) for the current user.
 
 ```bash
-flatpak install --user "release/Lumiere Git-0.0.2-x86_64.flatpak"
+flatpak install --user "release/Lumiere Git-0.0.3-x86_64.flatpak"
 flatpak run com.lolumi.lumieregit
 ```
 
